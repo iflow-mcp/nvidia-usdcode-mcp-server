@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 // src/server.ts
 import "dotenv/config";
 import { z } from "zod";
